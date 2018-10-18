@@ -10,6 +10,6 @@ Outil avec interface graphique minimal servant à s'abonner à un broker WSN (cf
 
 ## Screenshots
 
-![wsn-client-gui-desc.png](https://lh6.googleusercontent.com/AoMtm1qoMF-7DxXXctU_D-CEdMzgrP0jF0Us927E6WELbiBCHTFrlbpz2V_u9UFHR0U75m-JaTLP9oIlVXwT=w1920-h956)
+![wsn-client-gui-desc.png](https://lh3.googleusercontent.com/u/0/d/1hQaLmCgRHrOMdAYNQ8uwao3LIRO34UUy=s1600-k-iv1)
 
 ![wsn-client-gui-notif.png](https://lh5.googleusercontent.com/3tLxgUDpn-8Jns_kYbsCEi1JiITkBTM58INl7g7cAjuw7kQ-O9uxqWALjd-Wvez-IeVSjBrMgcAu16IVu1WA=w1920-h956)
