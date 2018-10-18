@@ -2,7 +2,7 @@
 
 ## Download
 
-[:arrow_down: wsn-client-1.0.jar](https://drive.google.com/open?id=1IoNiTURt2WXSMxRyTRKSLzgtNLslc2qs)
+[:arrow_down: wsn-client-1.1.jar](https://drive.google.com/file/d/1ToJ6i5yLs0D43zTOyFvtBPGi7Rkz9BIh/view?usp=sharing)
 
 ## Description
 
