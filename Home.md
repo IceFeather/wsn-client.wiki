@@ -4,6 +4,8 @@
 
 [:arrow_down: wsn-client-1.1.jar](https://drive.google.com/file/d/1ToJ6i5yLs0D43zTOyFvtBPGi7Rkz9BIh/view?usp=sharing)
 
+C'est un jar executable, une fois téléchargé, double-cliquez pour lancer le programme
+
 ## Description
 
 Outil avec interface graphique minimal servant à s'abonner à un broker WSN (cf : apache cxf)
