@@ -40,7 +40,7 @@ En effet si vous avez un programme qui écoute sur le port 8011, ce port étant 
 
 Utilisez donc un autre port pour vos autres instances : 8012, 8013 ...
 
-Il se peut aussi que le port par défaut soit déjà utilisé par votre système, alors vous devez de toute façon changer le port d'écoute :smiley: 
+Il se peut aussi que le port par défaut soit déjà utilisé par votre système, alors vous devez de toute façon changer le port d'écoute
 
 :gb: You can launch multiple instance of this program to listen multiple subscriptions, but for this you have got to use different ports, one for each instance.
 
