@@ -1,6 +1,6 @@
 # WSN Client
 
-## Download
+## Téléchargement
 
 [:arrow_down: wsn-client-2.0.jar](https://github.com/IceFeather/wsn-client/releases/download/v2.0/wsn-client-2.0.jar)
 
