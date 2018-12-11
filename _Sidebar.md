@@ -1,4 +1,5 @@
-* [:gb: English](#wsn-client-gb)
+|[:gb: **English version**](#wsn-client-gb)|
+|:---|
 
 # Sommaire
 
