@@ -60,6 +60,8 @@ Les formats disponibles sont
 Vous pouvez importer les notifications que vous avez précédemment sauvegardé au format `.xml` avec le bouton ![dossier](https://user-images.githubusercontent.com/14314847/49726099-82bf2580-fc6d-11e8-91f5-4af5aeeb696f.png)
 
 
+***
+
 
 # WSN Client :gb:
 
