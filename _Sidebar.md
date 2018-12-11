@@ -1,7 +1,3 @@
-# Langue
-
-* [:gb: English]()
-
 # Sommaire
 
 * [Téléchargement](#téléchargement)
