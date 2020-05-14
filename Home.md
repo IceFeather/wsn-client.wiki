@@ -83,11 +83,11 @@ Tool with minimal GUI used to subscribe to a WSN broker (cf : apache cxf)
 
 ### URL
 
-Broker URL of the platform whom we want to subscribe
+Broker URL of the platform which we want to subscribe
 
 ### Topic
 
-The topic whom we want to be subscribed to
+The topic which we want to be subscribed to
 
 ### Port
 
